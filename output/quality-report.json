@@ -1,0 +1,99 @@
+{
+  "sources": [
+    {
+      "url": "https://dados.anvisa.gov.br/dados/CONSULTAS/PRODUTOS/TA_CONSULTA_MEDICAMENTOS.CSV",
+      "path": "data/TA_CONSULTA_MEDICAMENTOS.CSV",
+      "downloadedAt": "2026-12-25T23:11:47.480Z",
+      "rows": 230660
+    },
+    {
+      "url": "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv",
+      "path": "data/DADOS_ABERTOS_MEDICAMENTOS.csv",
+      "downloadedAt": "2026-12-25T23:10:33.286Z",
+      "rows": 230660
+    }
+  ],
+  "notifiedRowsLeftOut": 21566,
+  "registrations": 32996,
+  "registrationsWithSeveralRows": 27658,
+  "repeatedRowsMerged": 176098,
+  "status": {
+    "inactive": 22590,
+    "active": 10406
+  },
+  "flags": {
+    "mixed-status": 2390,
+    "non-standard-number": 22,
+    "substance-mismatch": 50
+  },
+  "fields": {
+    "authorizationNumber": {
+      "filled": 32996,
+      "percent": 100
+    },
+    "productName": {
+      "filled": 32996,
+      "percent": 100
+    },
+    "country": {
+      "filled": 32996,
+      "percent": 100
+    },
+    "regulatoryAgency": {
+      "filled": 32996,
+      "percent": 100
+    },
+    "activeSubstances": {
+      "filled": 29483,
+      "percent": 89.4
+    },
+    "maHolder": {
+      "filled": 32996,
+      "percent": 100
+    },
+    "status": {
+      "filled": 32996,
+      "percent": 100
+    },
+    "authorizationDate": {
+      "filled": 32978,
+      "percent": 99.9
+    },
+    "expirationDate": {
+      "filled": 32810,
+      "percent": 99.4
+    },
+    "isActive": {
+      "filled": 32996,
+      "percent": 100
+    },
+    "regulatoryCategory": {
+      "filled": 31174,
+      "percent": 94.5
+    },
+    "therapeuticClass": {
+      "filled": 32281,
+      "percent": 97.8
+    },
+    "legalStatus": {
+      "filled": 0,
+      "percent": 0
+    },
+    "pharmaceuticalForm": {
+      "filled": 0,
+      "percent": 0
+    },
+    "sourceUrl": {
+      "filled": 32996,
+      "percent": 100
+    },
+    "scrapedAt": {
+      "filled": 32996,
+      "percent": 100
+    },
+    "extra": {
+      "filled": 32996,
+      "percent": 100
+    }
+  }
+}
