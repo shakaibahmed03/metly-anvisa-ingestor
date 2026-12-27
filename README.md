@@ -42,9 +42,14 @@ Start in `src/ingest.ts`. Follow these four steps in order.
 | 3. Clean | `normalize.ts` | Convert dates, translate categories and separate ingredient names. |
 | 4. Save | `schema.ts` and `ingest.ts` | Check each record with Zod, then write the two output files. |
 
-## Why is CLIFEMIN marked active?
+## How status is decided
 
-Search for `118600007` in the output. In `extra`, you’ll see two active rows, four inactive rows and the flag `mixed-status`. The program treats any active row as enough to mark the registration active. The flag tells you where that decision mattered.
+| ANVISA rows for one registration | Status in the output |
+|---|---|
+| At least one `Ativo` | `active` |
+| All `Inativo` | `inactive` |
+
+If a registration has both, it is `active` and gets the flag `mixed-status`.
 
 ## Documentation
 
