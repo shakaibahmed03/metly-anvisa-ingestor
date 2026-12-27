@@ -54,4 +54,4 @@ Search for `118600007` in the output. In `extra`, you’ll see two active rows, 
 
 ## AI use
 
-I used AI toold to explore the CSVs, and draft tests, and edit the documentation. I chose the rules and ran the project locally.
+I used AI toold to explore the CSVs, draft tests, and edit the documentation. I chose the rules and ran the project locally.
